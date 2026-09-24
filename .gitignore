@@ -1,0 +1,20 @@
+# GCC default executable
+a.out
+
+# Common build directories
+build/
+bin/
+out/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Make
+*.o
+*.obj
+*.a
+*.so
+*.so.*
